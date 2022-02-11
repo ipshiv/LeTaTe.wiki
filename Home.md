@@ -13,5 +13,5 @@ This is a mix of practice, notes, passed tests and, of course, theory.
 * RISC-V essentials
 * Linux
 * Computer science
-* Learning heap
+* [Learning heap](https://github.com/ipshiv/LeTaTe/wiki/Learning-heap)
 * Learning stack
