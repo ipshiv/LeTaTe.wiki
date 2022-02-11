@@ -5,7 +5,7 @@
 * ARM essentials
 * RISC-V essentials
 * [Linux](https://github.com/ipshiv/LeTaTe/wiki/Linux)
-  * HowTo's
+  * [HowTos](https://github.com/ipshiv/LeTaTe/wiki/Linux.-HowTos)
 * Computer science
 * [Learning heap](https://github.com/ipshiv/LeTaTe/wiki/Learning-heap)
 * Learning stack
